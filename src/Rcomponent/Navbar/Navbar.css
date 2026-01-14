@@ -1,0 +1,88 @@
+.navbar {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+  background-color: rgba(0, 0, 0, 0.05);
+  pointer-events: none;
+  padding: 1rem 0;
+}
+
+.navbar.sticky {
+  position: fixed;
+  top: 0;
+  bottom: auto;
+} 
+
+.navbar-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 2rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.navbar-menu {
+  list-style: none;
+  display: flex;
+  gap: 3rem;
+  margin: 0;
+  padding: 1rem 3rem;
+  pointer-events: auto; /* Enable clicks on the menu */
+  
+  /* Glass Effect */
+  background: rgba(255, 255, 255, 0.05);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.2);
+}
+
+.navbar-item {
+  position: relative;
+  color: white;
+  text-decoration: none;
+  font-size: 1rem; /* Increased from 0.85rem */
+  font-weight: 900; /* Increased from 500/Bold */
+  letter-spacing: 0.05em; /* Slightly more spacing for bolder text */
+  text-transform: uppercase;
+  opacity: 0.6;
+  transition: all 0.3s ease;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+}
+
+.navbar-item::before {
+  content: '/';
+  color: #00ff88; /* Neon green */
+  position: absolute;
+  left: -14px;
+  opacity: 0;
+  transition: all 0.3s ease;
+  font-weight: 1200;
+  font-size: 1.2rem; /* Scaled up */
+}
+
+.navbar-item:hover {
+  opacity: 1;
+  transform: translateX(8px);
+}
+
+.navbar-item:hover::before {
+  opacity: 1;
+  left: -6px;
+}
+
+@media (max-width: 768px) {
+  .navbar-menu {
+    gap: 1.5rem;
+  }
+  
+  .navbar-item {
+    font-size: 0.75rem;
+  }
+}

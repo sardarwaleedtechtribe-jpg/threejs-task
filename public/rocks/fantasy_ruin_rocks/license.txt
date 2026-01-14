@@ -1,0 +1,11 @@
+Model Information:
+* title:	Fantasy Ruin Rocks
+* source:	https://sketchfab.com/3d-models/fantasy-ruin-rocks-0fe38e5a01a3407a857e4a9fbb68ea0d
+* author:	KZNYKN (https://sketchfab.com/KZNYKN)
+
+Model License:
+* license type:	CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)
+* requirements:	Author must be credited. Commercial use is allowed.
+
+If you use this 3D model in your project be sure to copy paste this credit wherever you share it:
+This work is based on "Fantasy Ruin Rocks" (https://sketchfab.com/3d-models/fantasy-ruin-rocks-0fe38e5a01a3407a857e4a9fbb68ea0d) by KZNYKN (https://sketchfab.com/KZNYKN) licensed under CC-BY-4.0 (http://creativecommons.org/licenses/by/4.0/)

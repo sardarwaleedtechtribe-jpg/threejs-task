@@ -1,0 +1,95 @@
+/* ===== MASONRY GRID ===== */
+.cards-grid {
+  column-count: 4;
+  column-gap: 28px;
+  max-width: 800px;
+  margin: -15rem 12rem 0 auto; 
+  padding: 60px 20px;
+}
+
+/* ===== CARD BASE ===== */
+.card {
+  break-inside: avoid;
+  margin-bottom: 28px;
+  padding: 28px 26px;
+
+  background: linear-gradient(
+    180deg,
+    rgba(255, 255, 255, 0.06),
+    rgba(0, 255, 170, 0.12)
+  );
+
+  backdrop-filter: blur(16px);
+  border-radius: 26px;
+  border: 1px solid rgba(255, 255, 255, 0.08);
+
+  color: white;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+/* ===== COMPACT VARIANT (150+) ===== */
+.card--compact {
+  padding: 18px 20px;
+}
+
+/* ===== NUMBER ===== */
+.card-number {
+  font-size: 68px;
+  font-weight: 300;
+  line-height: 1;
+  letter-spacing: -1.5px;
+}
+
+.card--compact .card-number {
+  font-size: 52px;
+}
+
+/* ===== SUFFIX ===== */
+.card-suffix {
+  font-size: 20px;
+  margin-left: 4px;
+  vertical-align: top;
+  opacity: 0.85;
+}
+
+.card--compact .card-suffix {
+  font-size: 16px;
+}
+
+/* ===== TEXT ===== */
+.card-text {
+  margin-top: 18px;
+  font-size: 15px;
+  font-weight: 400;
+  opacity: 0.9;
+  max-width: 90%;
+}
+
+.card--compact .card-text {
+  margin-top: 10px;
+  font-size: 13px;
+}
+
+/* ===== SUBTEXT ===== */
+.card-subtext {
+  margin-top: 6px;
+  font-size: 13px;
+  font-weight: 300;
+  opacity: 0.6;
+  max-width: 90%;
+}
+
+/* ===== RESPONSIVE ===== */
+@media (max-width: 900px) {
+  .cards-grid {
+    column-count: 2;
+  }
+}
+
+@media (max-width: 500px) {
+  .cards-grid {
+    column-count: 1;
+  }
+}

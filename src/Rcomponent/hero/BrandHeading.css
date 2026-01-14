@@ -1,0 +1,118 @@
+/* src/component/BrandHeading/BrandHeading.css */
+
+.brand-heading {
+  position: absolute;
+  top: 40%;
+  left: 215px;
+  width: 25rem;
+  max-width: calc(100vw - 230px); /* Prevent overflow: viewport width minus left position + margin */
+  transform: translateY(-50%);
+  text-align: left;
+  margin: 0;
+  padding: 0;
+  z-index: 10;
+  box-sizing: border-box;
+}
+
+.brand-heading h1 {
+  font-size: 64px;
+  color: #ffffff;
+  font-weight: 600;
+  margin: 0 0 1rem 0;
+  line-height: 1.2;
+}
+
+/* LINK */
+.brand-heading a {
+  color: #ffffff;
+  text-decoration: none;
+  font-size: 1.52rem;
+  display: inline-block;
+  position: relative;
+  margin-top: 1rem;
+  padding-bottom: 6px;
+}
+
+/* BASE underline (always visible) */
+.brand-heading a::before {
+  content: '';
+  position: absolute;
+  left: 0; /* start from left */
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #4CAF50;
+  transform: scaleX(1);
+  transform-origin: right; /* shrink from right to left */
+  opacity: 1;
+  transition:
+    transform 2.45s ease,  /* smooth shrink */
+    opacity 0.5s ease;
+  z-index: 1;
+}
+
+/* HOVER loading bar (LEFT → RIGHT) */
+.brand-heading a::after {
+  content: '';
+  position: absolute;
+  left: 0; /* grow from left to right */
+  bottom: 0;
+  width: 100%;
+  height: 2px;
+  background-color: #4CAF50;
+  transform: scaleX(0);
+  transform-origin: left;
+  opacity: 0;
+  transition:
+    transform 2.45s ease,
+    opacity 0.25s ease;
+  z-index: 2;
+}
+
+.brand-heading a:hover::before {
+  transform: scaleX(1) translateY(5px);
+}
+
+/* Text Animation */
+.text-wrapper {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  vertical-align: top; /* Ensure alignment */
+}
+
+.txt-original,
+.txt-hover {
+  display: inline-block;
+  will-change: transform;
+}
+
+.txt-hover {
+  position: absolute;
+  top: 0;
+  left: 0;
+  transform: translate(-100%, 100%); /* Start from bottom-left */
+  opacity: 0;
+}
+
+.brand-heading a:hover .txt-original {
+  transform: translate(100%, -100%); /* Go top-right */
+  opacity: 0;
+  transition: transform 0.5s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.5s ease;
+}
+
+.brand-heading a:hover .txt-hover {
+  transform: translate(0, 0);
+  opacity: 1;
+  transition: transform 0.5s cubic-bezier(0.77, 0, 0.175, 1), opacity 0.5s ease;
+}
+
+
+
+/* Responsive */
+@media (max-width: 768px) {
+  .brand-heading h1 {
+    font-size: 2rem;
+    padding: 0 1rem;
+  }
+}

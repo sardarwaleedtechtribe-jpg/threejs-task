@@ -1,0 +1,29 @@
+html,
+body,
+#root
+{
+    width: 100%;
+    /* Remove fixed position to allow scrolling */
+    min-height: 100vh;
+    overflow-x: hidden; /* Prevent horizontal scroll */
+}
+
+body {
+  /* Add height to enable scrolling */
+  height: 500vh;
+  margin: 0;
+  padding: 0;
+}
+
+
+/* Show default cursor on desktop */
+@media (hover: hover) {
+    * {
+        cursor: default !important;
+    }
+}
+.content-wrapper {
+  position: relative;
+  width: 100%;
+  min-height: 100vh; /* Ensure it takes at least full viewport height */
+}

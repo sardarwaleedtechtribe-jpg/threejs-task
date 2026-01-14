@@ -1,0 +1,28 @@
+.logo {
+  position: fixed;
+  top: 2rem;
+  left: 2rem;
+  z-index: 2000;
+  font-size: 2.5rem;
+  font-weight: 900;
+  color: white;
+  display: flex;
+  align-items: center;
+  pointer-events: auto;
+  cursor: pointer;
+  font-family: 'Courier New', 'Consolas', monospace;
+}
+
+.logo-slash {
+  color: #00ff88;
+  font-weight: 600;
+  margin-right: -2px;
+  font-style: normal;
+  line-height: 1;
+}
+
+.logo-text {
+  font-weight: 900;
+  letter-spacing: -0.05em;
+  line-height: 1;
+}
